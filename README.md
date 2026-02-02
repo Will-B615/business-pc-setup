@@ -79,9 +79,3 @@ To edit and produce high‑resolution 4K graphics and videos, John needs a **wor
 On the software side, a modern operating system, a professional video editor, motion graphics and image‑editing tools, office apps, backup utilities, and endpoint protection together provide the environment needed to cut, grade, composite, and deliver media securely. Networking requirements—wired Ethernet, robust Wi‑Fi, access to enterprise storage (OneDrive/SharePoint or file servers), sufficient internet bandwidth, and VPN—allow John to move large assets, collaborate with teammates, and store work safely in line with enterprise practices.
 
 ---
-
-## How to Use This Repository
-
-- Use this README as a **template** for documenting workstation requirements for other roles.  
-- Duplicate the structure and adjust **hardware, software, networking, and “bringing it all together”** sections for each new employee profile.  
-- Store completed evaluation forms (PDF/Markdown) alongside this README to build a reusable catalog of role‑based endpoint designs.
